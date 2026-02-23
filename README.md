@@ -38,9 +38,7 @@ stone-paper-scissors-game/
 ---
 
 ## 🌐 Live Demo
-
- https://stone-paper-scissors-game-zeta.vercel.app/
-
+https://mohitkumar350.github.io/stone-paper-scissors-game/
 ---
 
 ## 🚀 How to Run Locally
