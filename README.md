@@ -39,10 +39,7 @@ stone-paper-scissors-game/
 
 ## 🌐 Live Demo
 
-(Add your Vercel link here)
-
-Example:
-https://your-project-name.vercel.app/
+ https://stone-paper-scissors-game-zeta.vercel.app/
 
 ---
 
